@@ -1,0 +1,6 @@
+{
+  "name": "AI Field Guide",
+  "description": "An empirical benchmark and calibrated field notes comparing 6 major AI models across real-world prompts, tested October 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

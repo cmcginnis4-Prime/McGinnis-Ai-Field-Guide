@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Field Guide - Things I Didn't Test</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F0FCF8;
+      color: #16211F;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-mono {
+      font-family: 'Space Mono', monospace;
+    }
+    .border-dashed-card {
+      border: 1.5px dashed #6E7D7A;
+      transition: border-color 200ms ease, border-style 200ms ease;
+    }
+    .border-dashed-card:hover {
+      border: 1.5px solid #0F6B5C;
+    }
+    .stagger-card {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 220ms ease, transform 220ms ease;
+    }
+    .stagger-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .stagger-card {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .border-dashed-card {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#F0FCF8] text-[#16211F]">
+
+  <!-- 1. LIGHT NAVIGATION (Same as other pages, Things I Didn't Test marked current) -->
+  <header class="w-full bg-[#F7F9F9] border-b border-[#D3DDDE] sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-bold text-xl tracking-tight text-[#16211F] hover:opacity-80 transition-opacity">
+        AI Field Guide
+      </a>
+      <nav class="flex items-center space-x-8 text-sm font-medium">
+        <a href="#" class="text-[#4A5A57] hover:text-[#16211F] transition-colors pb-1">
+          Pick Your Model
+        </a>
+        <a href="#" class="text-[#4A5A57] hover:text-[#16211F] transition-colors pb-1">
+          The Models
+        </a>
+        <a href="#" class="text-[#4A5A57] hover:text-[#16211F] transition-colors pb-1">
+          How I Tested
+        </a>
+        <a href="#" class="text-[#0F6B5C] font-semibold border-b-2 border-[#0F6B5C] pb-1">
+          Things I Didn't Test
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. HEADER: Full-width solid #0F6B5C band -->
+  <section class="w-full bg-[#0F6B5C] text-white py-16 md:py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4">
+        Things I Didn't Test
+      </h1>
+      <p class="text-lg md:text-xl font-normal text-white/80 max-w-2xl">
+        One tester, five prompts, not much sleep.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. MISSING DATA ENTRIES: Bento Grid -->
+  <main class="w-full max-w-6xl mx-auto px-6 py-12 md:py-16 flex-1">
+    <div class="mb-8">
+      <span class="font-mono text-xs uppercase tracking-wider text-[#0B5448] font-bold">
+        KNOWN GAPS
+      </span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Card 01 -->
+      <div class="stagger-card border-dashed-card bg-[#F7F9F9] rounded-[12px] p-6 md:p-8 flex flex-col justify-between visible">
+        <div>
+          <div class="font-mono text-xs font-bold text-[#0B5448] uppercase tracking-wider mb-3">
+            MISSING DATA NO. 01
+          </div>
+          <h2 class="text-2xl font-semibold text-[#16211F] mb-3">
+            One tester
+          </h2>
+          <p class="text-[#4A5A57] text-base leading-relaxed">
+            These are my opinions, from my own experience.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 02 -->
+      <div class="stagger-card border-dashed-card bg-[#F7F9F9] rounded-[12px] p-6 md:p-8 flex flex-col justify-between visible">
+        <div>
+          <div class="font-mono text-xs font-bold text-[#0B5448] uppercase tracking-wider mb-3">
+            MISSING DATA NO. 02
+          </div>
+          <h2 class="text-2xl font-semibold text-[#16211F] mb-3">
+            Five prompts
+          </h2>
+          <p class="text-[#4A5A57] text-base leading-relaxed">
+            A small sample.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 03 -->
+      <div class="stagger-card border-dashed-card bg-[#F7F9F9] rounded-[12px] p-6 md:p-8 flex flex-col justify-between visible">
+        <div>
+          <div class="font-mono text-xs font-bold text-[#0B5448] uppercase tracking-wider mb-3">
+            MISSING DATA NO. 03
+          </div>
+          <h2 class="text-2xl font-semibold text-[#16211F] mb-3">
+            No local-business test
+          </h2>
+          <p class="text-[#4A5A57] text-base leading-relaxed">
+            I never tested a real local-business project.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 04 -->
+      <div class="stagger-card border-dashed-card bg-[#F7F9F9] rounded-[12px] p-6 md:p-8 flex flex-col justify-between visible">
+        <div>
+          <div class="font-mono text-xs font-bold text-[#0B5448] uppercase tracking-wider mb-3">
+            MISSING DATA NO. 04
+          </div>
+          <h2 class="text-2xl font-semibold text-[#16211F] mb-3">
+            Free and school tiers only
+          </h2>
+          <p class="text-[#4A5A57] text-base leading-relaxed">
+            Paid plans weren't tested.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 05 (Spans 2 cols on md to complete bento rhythm or neat 2-col balance) -->
+      
+    </div>
+  </main>
+
+  <!-- 4. EXPIRATION NOTE: Full-width dark band (#16211F) -->
+  <section class="w-full bg-[#16211F] text-white py-14 md:py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="font-mono text-xs font-bold text-[#6FD1BD] uppercase tracking-wider mb-4">
+        EXPIRATION DATE
+      </div>
+      <div class="text-3xl md:text-4xl font-semibold text-[#E6EDEC] mb-3">
+        Tested October 2026.
+      </div>
+      <div class="text-[18px] text-[#A9B7B4] leading-relaxed max-w-3xl">
+        Models change fast, so my verdicts may expire, but the method won't.
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FOOTER NUDGE -->
+  <section class="w-full max-w-6xl mx-auto px-6 py-10">
+    <div class="border border-dashed border-[#6E7D7A] rounded-xl p-6 md:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 bg-[#F7F9F9]">
+      <span class="text-lg md:text-xl font-medium text-[#16211F]">
+        Ready to choose?
+      </span>
+      <a href="#" class="inline-flex items-center text-[#0B5448] hover:text-[#0F6B5C] font-semibold text-base transition-colors group">
+        Pick Your Model <span class="ml-1 transition-transform group-hover:translate-x-1">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 6. FOOTER -->
+  <footer class="w-full border-t border-[#D3DDDE] py-8 px-6 bg-transparent">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="font-mono text-xs uppercase tracking-wider text-[#6E7D7A]">
+        AI Field Guide · Tested October 2026
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactivity & Stagger Motion -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const cards = document.querySelectorAll('.stagger-card');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            cards.forEach((card, index) => {
+              setTimeout(() => {
+                card.classList.add('visible');
+              }, index * 40); // 150-250ms feel for the cascade
+            });
+            observer.disconnect();
+          }
+        });
+      }, { threshold: 0.1 });
+
+      const firstCard = cards[0];
+      if (firstCard) {
+        observer.observe(firstCard);
+      }
+    });
+  </script>
+
+
+
+
+</body></html>
